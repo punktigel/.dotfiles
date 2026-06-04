@@ -1,7 +1,6 @@
 -- Execute command: <cmd> ... <CR> || : ... <CR>
 
-
--- set the <leader> key to SPACE
+ -- Set <Leader> key: `<Space>`
 vim.g.mapleader = ' '
 
 
@@ -49,3 +48,7 @@ vim.keymap.set('n', '<C-l>', '<C-w>>', { desc = "Resize window [l] increase - ho
 vim.keymap.set('n', '<leader>i', '<cmd>Inspect<CR>', { desc = "[I]nspect highlighting under the cursor"})
 
 vim.keymap.set("n", "<leader>x", "<cmd>PlenaryBustedFile %<CR>", { desc = "Plenary: Test current file with Plenary" })
+
+
+vim.keymap.set("n", "<leader>se", "<cmd>setlocal spell spelllang=en_us<CR>", { desc = "[S]pelling language [E]nglish"})
+vim.keymap.set("n", "<leader>sg", "<cmd>setlocal spell spelllang=de<CR>", { desc = "[S]pelling language [G]erman"})

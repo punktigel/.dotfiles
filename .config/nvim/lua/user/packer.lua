@@ -17,9 +17,6 @@ return require('packer').startup(function(use)
     -- --------------------------------------------------
     use 'rose-pine/neovim'
 
-    -- Show color - Edit colorschemes
-    use 'norcalli/nvim-colorizer.lua'
-
 
     --------------------------------------------------
     -- lualine
