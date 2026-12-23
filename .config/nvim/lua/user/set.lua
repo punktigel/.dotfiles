@@ -15,7 +15,7 @@ vim.opt.wrap = false -- no wrapping
 vim.opt.hlsearch = true --false
 vim.opt.incsearch = true
 
-vim.opt.scrolloff = 8       -- 8 Lines on top and under Cursor
+vim.opt.scrolloff = 12       -- 12 Lines on top and under Cursor
 vim.opt.sidescrolloff = 20  -- 20 columns on left and right of the Cursor
 
 vim.opt.ruler = true -- Current position in the low right corner
